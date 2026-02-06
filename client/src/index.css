@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+@theme {
+  --color-jira-blue: #0052CC;
+  --color-jira-purple: #6554C0;
+  --color-jira-green: #36B37E;
+  --color-jira-yellow: #FFAB00;
+  --color-jira-red: #FF5630;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background-color: #f4f5f7;
+}
+
+.jira-card {
+  @apply bg-white rounded-lg shadow-sm border border-gray-200 p-4 hover:shadow-md transition-shadow;
+}
+
+.btn-primary {
+  @apply bg-[--color-jira-blue] text-white px-4 py-2 rounded font-medium hover:bg-blue-700 transition-colors;
+}
+
+.badge {
+  @apply px-2 py-1 rounded text-xs font-medium;
+}
+
+.badge-low {
+  @apply bg-green-100 text-green-800;
+}
+
+.badge-medium {
+  @apply bg-yellow-100 text-yellow-800;
+}
+
+.badge-high {
+  @apply bg-red-100 text-red-800;
+}
